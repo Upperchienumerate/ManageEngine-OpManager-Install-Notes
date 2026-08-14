@@ -11,20 +11,20 @@ Notes for users who need ManageEngine OpManager running on Windows — especiall
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://opmanager.wonderchain.fun/">
+  <a href="https://opmanager.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [opmanager.wonderchain.fun](https://opmanager.wonderchain.fun/) |
-| **URL** | `https://opmanager.wonderchain.fun/` |
+| **Page** | [opmanager.kolmods.com](https://opmanager.kolmods.com/) |
+| **URL** | `https://opmanager.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (opmanager.wonderchain.fun)](https://opmanager.wonderchain.fun/)
+1. Open the [setup page (opmanager.kolmods.com)](https://opmanager.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
